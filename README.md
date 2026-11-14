@@ -104,7 +104,6 @@ python render.py --encode --fps=24 --audio=assets/song.mp3 --out=out/video.mp4
 
 - **渲染器是 Windows + Edge 专用的。** `EDGE` 路径写死在 `render.py` 顶部，macOS / Linux 需要自己改。
 - **没有内置示例项目。** 仓库里只有流程和渲染器，`studio.html` 得自己搭（或者让 AI 照着 SKILL.md 搭）。
-- **时间预算是基于 4070 测的。** 显存小的机器渲长片会很慢，按第 5 章先测速。
 - **它不生成音乐，也不分析音频。** 时间轴要你自己（或 AI）对。
 
 ## 许可
